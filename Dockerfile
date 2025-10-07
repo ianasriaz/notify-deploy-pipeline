@@ -1,0 +1,8 @@
+# Use an official Nginx image
+FROM nginx:alpine
+
+# Copy your static site into the container
+COPY index.html /usr/share/nginx/html/index.html
+
+# Expose port 80
+EXPOSE 80
